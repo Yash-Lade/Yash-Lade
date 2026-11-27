@@ -12,7 +12,7 @@
 
 <div align="left">
  
-- I’m currently learning **DSA, NodeJs.**
+- I’m currently working in the field of Data Engineering (Azure Databricks)
 
 - Ask me about **tech stuff, animes, shady websites... or anything [here](https://x.com/Yashlade5)**
 
